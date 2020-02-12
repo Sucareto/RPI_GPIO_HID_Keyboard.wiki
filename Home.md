@@ -9,7 +9,7 @@
 
 进行必要的设置后，克隆本项目：
 ```
-git clone https://github.com/Moe-New/RPI_GPIO_HID_Keyboard.git
+git clone https://github.com/Sucaretto/RPI_GPIO_HID_Keyboard.git
 ```
 启用 USB HID 设备：
 ```
@@ -32,4 +32,4 @@ sudo chmod +x /opt/sdvx_controller.py
 ```
 默认启用了 headless 模式，可按需修改 sdvx_headless.service 文件。
 
-这就完了...如有问题请查看 [README.md](https://github.com/Moe-New/RPI_GPIO_HID_Keyboard/blob/master/README.md) 或开 issues...
+这就完了...如有问题请查看 [README.md](https://github.com/Sucaretto/RPI_GPIO_HID_Keyboard/blob/master/README.md) 或开 issues...
